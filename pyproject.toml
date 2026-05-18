@@ -1,0 +1,15 @@
+[project]
+name = "2026-pharmacokinetic"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = "==3.9.25"
+dependencies = [
+    "auto-sklearn>=0.15.0",
+    "numpy==1.26.4",
+    "pandas>=2.3.3",
+    "plotly>=6.7.0",
+    "scikit-learn>=0.24.2",
+    "setuptools<81",
+    "wheel>=0.47.0",
+]
